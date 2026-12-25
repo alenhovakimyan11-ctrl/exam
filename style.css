@@ -30,7 +30,8 @@ a {
     font-weight: 500;
 }
 
-button, input {
+button,
+input {
     font-family: var(--font);
 }
 
@@ -38,7 +39,8 @@ button {
     cursor: pointer;
 }
 
-h1, h2 {
+h1,
+h2 {
     line-height: 1.2;
 }
 
@@ -52,7 +54,7 @@ h3 {
 }
 
 .cont {
-    max-width: 1276px;
+    max-width: 1150px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -110,7 +112,8 @@ nav {
     stroke-width: 2;
 }
 
-.burger, .menu {
+.burger,
+.menu {
     display: none;
 }
 
@@ -124,7 +127,7 @@ nav {
     color: #333;
 }
 
-.range > p {
+.range>p {
     font-size: 1.25rem;
     color: #666;
 }
@@ -168,7 +171,7 @@ nav {
     background: var(--light);
 }
 
-.card > img {
+.card>img {
     width: 100%;
     aspect-ratio: 285 / 301;
     object-fit: cover;
@@ -257,7 +260,6 @@ del {
 }
 
 .text {
-    flex: none;
     width: 422px;
 }
 
@@ -283,7 +285,7 @@ del {
     position: relative;
 }
 
-.slide > img {
+.slide>img {
     width: 404px;
     height: 582px;
     object-fit: cover;
@@ -372,7 +374,7 @@ del {
     text-align: center;
 }
 
-.share > p {
+.share>p {
     font-size: 1.25rem;
     font-weight: 600;
     color: #616161;
@@ -429,7 +431,8 @@ footer {
     gap: 10px;
 }
 
-.cols input, .cols form button {
+.cols input,
+.cols form button {
     border: none;
     border-bottom: 1px solid #000;
     background: none;
@@ -535,7 +538,7 @@ footer {
         height: 22px;
     }
 
-    .range > p {
+    .range>p {
         font-size: 1rem;
     }
 
@@ -630,7 +633,7 @@ footer {
         margin: 0 auto;
     }
 
-    .slide > img,
+    .slide>img,
     .more img {
         width: 100%;
         height: auto;
@@ -660,12 +663,12 @@ footer {
     grid-template-columns: 100%;
 }
 
-.hero > img,
+.hero>img,
 .box {
     grid-area: 1 / 1;
 }
 
-.hero > img {
+.hero>img {
     width: 100%;
     height: min(716px, 49.7vw);
     object-fit: cover;
@@ -708,7 +711,7 @@ footer {
 }
 
 @media (max-width: 1000px) {
-    .hero > img {
+    .hero>img {
         height: 450px;
         align-self: start;
     }
@@ -742,7 +745,7 @@ footer {
 }
 
 @media (max-width: 700px) {
-    .hero > img {
+    .hero>img {
         height: 320px;
     }
 
